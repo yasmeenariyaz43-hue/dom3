@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Manipulation Assessment</title>
+    <style>
+        /* Optional basic styling for better layout */
+        body {
+            font-family: sans-serif;
+            padding: 20px;
+        }
+        .controls {
+            margin-bottom: 20px;
+        }
+        input, button {
+            padding: 10px;
+            margin-right: 10px;
+        }
+        #colorBox {
+            width: 300px;
+            height: 150px;
+            background-color: lightgray; /* Initial color */
+            border: 1px solid black;
+            padding: 15px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>L1-Interactive DOM Manipulation</h1>
+
+    <div class="controls">
+        <!-- 1. Input field for color name -->
+        <input type="text" id="colorInput" placeholder="Enter color name">
+        <!-- 3. Button "Change Background" -->
+        <button id="changeBgButton">Change Background</button>
+    </div>
+
+    <div class="controls">
+        <!-- 2. Input field for text content -->
+        <input type="text" id="textInput" placeholder="Type text content">
+        <!-- 4. Button "Update Text" -->
+        <button id="updateTextButton">Update Text</button>
+    </div>
+
+    <!-- 5. Div with initial content -->
+    <div id="colorBox">
+        <p id="contentParagraph">This is the initial text content of the div.</p>
+    </div>
+
+    <!-- Link the JavaScript file -->
+    <script src="d3.js"></script>
+</body>
+</html>
